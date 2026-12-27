@@ -27,7 +27,6 @@ export const CartDrawer: React.FC = () => {
     setIsGiftWrap,
   } = useCart();
 
-  
   const { formatPrice } = useCurrency();
   const navigate = useNavigate();
   const [couponInput, setCouponInput] = useState('');
