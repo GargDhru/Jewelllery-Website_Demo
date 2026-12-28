@@ -221,7 +221,6 @@ export const CartDrawer: React.FC = () => {
                         onClick={removeCoupon}
                         className="text-stone-500 hover:text-red-600 font-semibold text-[11px]"
                       >
-                        
                          Remove
                       </button>
                     </div>
