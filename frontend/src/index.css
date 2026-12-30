@@ -36,8 +36,6 @@
 
 ::-webkit-scrollbar-thumb:hover {
   background: #B89228;
-}
-
 /* Animations */
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(4px); }
